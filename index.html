@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>EAP 2026 - Treino de Questões</title>
+<link rel="icon" type="image/ico" href="icone.ico">
+<link rel="apple-touch-icon" href="icone.ico">
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f2f4f7;
+    margin:0;
+    padding:20px;
+}
+
+.container{
+    max-width:950px;
+    margin:auto;
+    background:white;
+    padding:25px;
+    border-radius:14px;
+    box-shadow:0 0 18px rgba(0,0,0,0.12);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:8px;
+}
+
+.subtitulo{
+    text-align:center;
+    color:#666;
+    margin-bottom:25px;
+    line-height:1.5;
+}
+
+.painel{
+    margin-bottom:20px;
+}
+
+label{
+    font-weight:bold;
+}
+
+select{
+    width:100%;
+    padding:12px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    margin-top:5px;
+    font-size:16px;
+}
+
+.questao{
+    font-size:22px;
+    line-height:1.5;
+    margin:25px 0;
+}
+
+.opcoes{
+    margin:25px 0;
+}
+
+button{
+    padding:12px 18px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    margin:5px;
+    font-size:16px;
+}
+
+.btn-certo{
+    background:#2e7d32;
+    color:white;
+}
+
+.btn-errado{
+    background:#c62828;
+    color:white;
+}
+
+.btn-verificar{
+    background:#1565c0;
+    color:white;
+}
+
+.btn-proxima{
+    background:#6a1b9a;
+    color:white;
+}
+
+.btn-simulado{
+    background:#ef6c00;
+    color:white;
+}
+
+.btn-normal{
+    background:#455a64;
+    color:white;
+}
+
+.btn-finalizar{
+    background:#b71c1c;
+    color:white;
+}
+
+.resultado{
+    margin-top:20px;
+    background:#eef2f7;
+    padding:15px;
+    border-radius:10px;
+}
+
+.acerto{
+    color:#2e7d32;
+    font-weight:bold;
+}
+
+.erro{
+    color:#c62828;
+    font-weight:bold;
+}
+
+.info{
+    margin-top:15px;
+    background:white;
+    padding:12px;
+    border-left:5px solid #1565c0;
+}
+
+.barra-status{
+    background:#263238;
+    color:white;
+    padding:12px;
+    border-radius:10px;
+    margin-bottom:20px;
+    display:grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap:10px;
+    text-align:center;
+}
+
+.status-item{
+    background:#37474f;
+    padding:10px;
+    border-radius:8px;
+}
+
+.tempo-bom{
+    color:#2e7d32;
+    font-weight:bold;
+}
+
+.tempo-ruim{
+    color:#c62828;
+    font-weight:bold;
+}
+
+@media(max-width:700px){
+    .barra-status{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>
+        Sistema de Treinamento para o Exame de Aptidão Profissional (EAP) 2026
+    </h1>
+
+    <p class="subtitulo">
+        Plataforma de estudo para resolução de questões de Certo ou Errado,
+        com identificação do volume de referência, apoio à consulta bibliográfica
+        e simulação objetiva com 40 questões.
+    </p>
+
+    <div class="barra-status">
+        <div class="status-item">
+            <strong>Modo</strong><br>
+            <span id="statusModo">Treino</span>
+        </div>
+
+        <div class="status-item">
+            <strong>Tempo restante</strong><br>
+            <span id="tempoTotal">00:00:00</span>
+        </div>
+
+        <div class="status-item">
+            <strong>Questão atual</strong><br>
+            <span id="tempoQuestao">00:00</span>
+        </div>
+
+        <div class="status-item">
+            <strong>Tempo ideal</strong><br>
+            <span id="tempoIdeal">06:00</span>
+        </div>
+
+        <div class="status-item">
+            <strong>Acertos</strong><br>
+            <span id="statusAcertos">0</span>
+        </div>
+    </div>
+
+    <div class="painel">
+        <label for="filtroVolume">
+            Filtrar por volume:
+        </label>
+
+        <select id="filtroVolume">
+            <option value="todos">Todos os volumes</option>
+            <option value="aleatorio40">Simulado aleatório - 40 questões</option>
+        </select>
+    </div>
+
+    <div class="painel">
+        <button class="btn-normal" onclick="iniciarModoTreino()">
+            Modo Treino
+        </button>
+
+        <button class="btn-simulado" onclick="iniciarSimulado()">
+            Iniciar Simulado EAP 2026
+        </button>
+
+        <button class="btn-finalizar" onclick="confirmarFinalizarSimulado()">
+            Encerrar Simulado Agora
+        </button>
+    </div>
+
+    <div id="areaQuestao"></div>
+
+</div>
+
+<script>
+let bancoQuestoes = [];
+let questoesFiltradas = [];
+let indiceAtual = 0;
+let respostaUsuario = null;
+
+let modoSimulado = false;
+let acertos = 0;
+let erros = 0;
+let respondidas = 0;
+
+let inicioTotal = null;
+let inicioQuestao = null;
+let intervaloCronometro = null;
+
+const DURACAO_SIMULADO_SEGUNDOS = 240 * 60;
+const TEMPO_IDEAL_QUESTAO = 6 * 60;
+
+const areaQuestao = document.getElementById("areaQuestao");
+const filtroVolume = document.getElementById("filtroVolume");
+
+async function carregarQuestoes(){
+
+    const arquivos = [
+        "dados/volume_1.json",
+        "dados/volume_2.json",
+        "dados/volume_3.json",
+        "dados/volume_4.json",
+        "dados/volume_5.json",
+        "dados/volume_6.json",
+        "dados/volume_7.json"
+    ];
+
+    let questoes = [];
+
+    for(const arquivo of arquivos){
+
+        try{
+            const resposta = await fetch(arquivo);
+
+            if(!resposta.ok){
+                console.log("Arquivo não encontrado:", arquivo);
+                continue;
+            }
+
+            const dados = await resposta.json();
+            questoes.push(...dados);
+
+        }catch(erro){
+            console.log("Erro ao carregar:", arquivo, erro);
+        }
+    }
+
+    return questoes;
+}
+
+async function iniciar(){
+
+    areaQuestao.innerHTML = "<p>Carregando questões...</p>";
+
+    bancoQuestoes = await carregarQuestoes();
+
+    questoesFiltradas = [...bancoQuestoes];
+
+    if(bancoQuestoes.length === 0){
+        areaQuestao.innerHTML = `
+            <p>Nenhuma questão foi carregada.</p>
+            <p>
+                Verifique se os arquivos JSON estão na pasta <strong>dados</strong>
+                e se o site está sendo aberto pelo Live Server ou GitHub Pages.
+            </p>
+        `;
+        return;
+    }
+
+    carregarFiltro();
+    iniciarModoTreino();
+
+    filtroVolume.addEventListener("change", filtrarQuestoes);
+}
+
+function carregarFiltro(){
+
+    const volumes = [
+        ...new Set(
+            bancoQuestoes.map(q => q.volume)
+        )
+    ];
+
+    volumes.forEach(volume => {
+        const option = document.createElement("option");
+        option.value = volume;
+        option.textContent = volume;
+        filtroVolume.appendChild(option);
+    });
+}
+
+function iniciarModoTreino(){
+
+    modoSimulado = false;
+    acertos = 0;
+    erros = 0;
+    respondidas = 0;
+
+    pararCronometro();
+
+    document.getElementById("statusModo").textContent = "Treino";
+    document.getElementById("tempoTotal").textContent = "00:00:00";
+    document.getElementById("tempoQuestao").textContent = "00:00";
+    document.getElementById("tempoIdeal").textContent = "06:00";
+    document.getElementById("statusAcertos").textContent = "0";
+
+    filtroVolume.value = "todos";
+    questoesFiltradas = [...bancoQuestoes];
+    indiceAtual = 0;
+
+    mostrarQuestao();
+}
+
+function iniciarSimulado(){
+
+    modoSimulado = true;
+    acertos = 0;
+    erros = 0;
+    respondidas = 0;
+
+    const quantidade = Math.min(40, bancoQuestoes.length);
+
+    questoesFiltradas = embaralhar([...bancoQuestoes]).slice(0, quantidade);
+
+    indiceAtual = 0;
+
+    inicioTotal = new Date();
+    inicioQuestao = new Date();
+
+    document.getElementById("statusModo").textContent = "Simulado";
+    document.getElementById("statusAcertos").textContent = "0";
+    document.getElementById("tempoIdeal").textContent = "06:00";
+
+    iniciarCronometro();
+
+    mostrarQuestao();
+}
+
+function filtrarQuestoes(){
+
+    const valor = filtroVolume.value;
+
+    if(valor === "aleatorio40"){
+        iniciarSimulado();
+        return;
+    }
+
+    modoSimulado = false;
+    pararCronometro();
+
+    document.getElementById("statusModo").textContent = "Treino";
+    document.getElementById("tempoTotal").textContent = "00:00:00";
+    document.getElementById("tempoQuestao").textContent = "00:00";
+    document.getElementById("statusAcertos").textContent = "0";
+
+    if(valor === "todos"){
+        questoesFiltradas = [...bancoQuestoes];
+    }else{
+        questoesFiltradas = bancoQuestoes.filter(
+            q => q.volume === valor
+        );
+    }
+
+    indiceAtual = 0;
+    acertos = 0;
+    erros = 0;
+    respondidas = 0;
+
+    mostrarQuestao();
+}
+
+function embaralhar(array){
+
+    for(let i = array.length - 1; i > 0; i--){
+        const j = Math.floor(Math.random() * (i + 1));
+        [array[i], array[j]] = [array[j], array[i]];
+    }
+
+    return array;
+}
+
+function iniciarCronometro(){
+
+    pararCronometro();
+
+    intervaloCronometro = setInterval(() => {
+
+        if(!modoSimulado){
+            return;
+        }
+
+        const agora = new Date();
+
+        const segundosTotal =
+            Math.floor((agora - inicioTotal) / 1000);
+
+        const segundosQuestao =
+            Math.floor((agora - inicioQuestao) / 1000);
+
+        const restante =
+            DURACAO_SIMULADO_SEGUNDOS - segundosTotal;
+
+        document.getElementById("tempoTotal").textContent =
+            formatarTempo(Math.max(restante, 0));
+
+        document.getElementById("tempoQuestao").textContent =
+            formatarTempoCurto(segundosQuestao);
+
+        if(restante <= 0){
+            finalizarSimulado();
+        }
+
+    }, 1000);
+}
+
+function pararCronometro(){
+
+    if(intervaloCronometro){
+        clearInterval(intervaloCronometro);
+        intervaloCronometro = null;
+    }
+}
+
+function formatarTempo(segundos){
+
+    const h = Math.floor(segundos / 3600);
+    const m = Math.floor((segundos % 3600) / 60);
+    const s = segundos % 60;
+
+    return `${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+}
+
+function formatarTempoCurto(segundos){
+
+    const m = Math.floor(segundos / 60);
+    const s = segundos % 60;
+
+    return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+}
+
+function mostrarQuestao(){
+
+    respostaUsuario = null;
+    inicioQuestao = new Date();
+
+    if(questoesFiltradas.length === 0){
+        areaQuestao.innerHTML = "<p>Nenhuma questão encontrada.</p>";
+        return;
+    }
+
+    const q = questoesFiltradas[indiceAtual];
+
+    const volumes = [
+        ...new Set(
+            bancoQuestoes.map(item => item.volume)
+        )
+    ];
+
+    areaQuestao.innerHTML = `
+        <p>
+            <strong>
+                Questão ${indiceAtual + 1} de ${questoesFiltradas.length}
+            </strong>
+        </p>
+
+        <div class="questao">
+            ${q.pergunta}
+        </div>
+
+        <div class="opcoes">
+            <h3>Certo ou Errado?</h3>
+
+            <button class="btn-certo" onclick="selecionarResposta(true)">
+                Certo
+            </button>
+
+            <button class="btn-errado" onclick="selecionarResposta(false)">
+                Errado
+            </button>
+        </div>
+
+        <div class="opcoes">
+            <h3>Em qual volume está?</h3>
+
+            <select id="respostaVolume">
+                <option value="">
+                    Selecione o volume
+                </option>
+
+                ${volumes.map(volume => `
+                    <option value="${volume}">
+                        ${volume}
+                    </option>
+                `).join("")}
+            </select>
+        </div>
+
+        <button class="btn-verificar" onclick="verificarResposta()">
+            Verificar
+        </button>
+
+        ${modoSimulado ? `
+            <button class="btn-finalizar" onclick="confirmarFinalizarSimulado()">
+                Encerrar Simulado Agora
+            </button>
+        ` : ""}
+
+        <div id="resultado"></div>
+    `;
+}
+
+function selecionarResposta(valor){
+
+    respostaUsuario = valor;
+
+    document.querySelector(".btn-certo").style.opacity = "0.5";
+    document.querySelector(".btn-errado").style.opacity = "0.5";
+
+    if(valor === true){
+        document.querySelector(".btn-certo").style.opacity = "1";
+    }else{
+        document.querySelector(".btn-errado").style.opacity = "1";
+    }
+}
+
+function verificarResposta(){
+
+    const q = questoesFiltradas[indiceAtual];
+    const volumeUsuario = document.getElementById("respostaVolume").value;
+
+    if(respostaUsuario === null){
+        alert("Marque Certo ou Errado.");
+        return;
+    }
+
+    if(volumeUsuario === ""){
+        alert("Escolha o volume.");
+        return;
+    }
+
+    const acertouResposta = respostaUsuario === q.resposta;
+    const acertouVolume = volumeUsuario === q.volume;
+
+    if(acertouResposta && acertouVolume){
+        acertos++;
+    }else{
+        erros++;
+    }
+
+    respondidas++;
+
+    document.getElementById("statusAcertos").textContent = acertos;
+
+    const segundosQuestao =
+        Math.floor((new Date() - inicioQuestao) / 1000);
+
+    const saldoQuestao =
+        TEMPO_IDEAL_QUESTAO - segundosQuestao;
+
+    const classeTempo =
+        saldoQuestao >= 0 ? "tempo-bom" : "tempo-ruim";
+
+    const textoSaldo =
+        saldoQuestao >= 0
+            ? `Você ganhou ${formatarTempoCurto(saldoQuestao)} em relação ao tempo ideal.`
+            : `Você passou ${formatarTempoCurto(Math.abs(saldoQuestao))} do tempo ideal.`;
+
+    document.getElementById("resultado").innerHTML = `
+        <div class="resultado">
+
+            <p>
+                <strong>Tempo gasto nesta questão:</strong>
+                ${formatarTempoCurto(segundosQuestao)}
+            </p>
+
+            <p>
+                <strong>Tempo ideal por questão:</strong>
+                06:00
+            </p>
+
+            <p class="${classeTempo}">
+                ${textoSaldo}
+            </p>
+
+            <p class="${acertouResposta ? "acerto" : "erro"}">
+                ${acertouResposta
+                    ? "Você acertou o Certo ou Errado."
+                    : "Você errou o Certo ou Errado."
+                }
+            </p>
+
+            <p class="${acertouVolume ? "acerto" : "erro"}">
+                ${acertouVolume
+                    ? "Você acertou o volume de referência."
+                    : "Você errou o volume de referência."
+                }
+            </p>
+
+            <div class="info">
+                <p>
+                    <strong>Resposta correta:</strong>
+                    ${q.resposta ? "Certo" : "Errado"}
+                </p>
+
+                <p>
+                    <strong>Volume:</strong>
+                    ${q.volume}
+                </p>
+
+                <p>
+                    <strong>Tópico:</strong>
+                    ${q.topico}
+                </p>
+
+                <p>
+                    <strong>Explicação:</strong>
+                    ${q.explicacao}
+                </p>
+            </div>
+
+            <button class="btn-proxima" onclick="proximaQuestao()">
+                Próxima Questão
+            </button>
+
+            ${modoSimulado ? `
+                <button class="btn-finalizar" onclick="confirmarFinalizarSimulado()">
+                    Encerrar Simulado Agora
+                </button>
+            ` : ""}
+
+        </div>
+    `;
+}
+
+function proximaQuestao(){
+
+    indiceAtual++;
+
+    if(indiceAtual >= questoesFiltradas.length){
+
+        if(modoSimulado){
+            finalizarSimulado();
+            return;
+        }
+
+        indiceAtual = 0;
+    }
+
+    mostrarQuestao();
+}
+
+function confirmarFinalizarSimulado(){
+
+    if(!modoSimulado){
+        alert("Você não está em um simulado.");
+        return;
+    }
+
+    const confirmar = confirm(
+        "Deseja encerrar o simulado agora?"
+    );
+
+    if(confirmar){
+        finalizarSimulado();
+    }
+}
+
+function finalizarSimulado(){
+
+    pararCronometro();
+
+    const total = questoesFiltradas.length;
+    const nota = acertos * 0.25;
+    const percentual = total > 0 ? ((acertos / total) * 100).toFixed(1) : 0;
+
+    let tempoUsado = 0;
+
+    if(inicioTotal){
+        tempoUsado = Math.floor((new Date() - inicioTotal) / 1000);
+    }
+
+    modoSimulado = false;
+
+    document.getElementById("statusModo").textContent = "Finalizado";
+    document.getElementById("tempoQuestao").textContent = "00:00";
+
+    areaQuestao.innerHTML = `
+        <div class="resultado">
+            <h2>Simulado finalizado</h2>
+
+            <p><strong>Total de questões do simulado:</strong> ${total}</p>
+            <p><strong>Questões respondidas:</strong> ${respondidas}</p>
+            <p><strong>Acertos completos:</strong> ${acertos}</p>
+            <p><strong>Erros:</strong> ${erros}</p>
+            <p><strong>Percentual:</strong> ${percentual}%</p>
+            <p><strong>Nota estimada:</strong> ${nota.toFixed(2)} pontos</p>
+            <p><strong>Tempo utilizado:</strong> ${formatarTempo(tempoUsado)}</p>
+            <p><strong>Tempo ideal por questão:</strong> 06:00</p>
+
+            <p>
+                Critério utilizado: a questão só conta como acerto completo
+                quando você acerta o Certo ou Errado e também o volume de referência.
+            </p>
+
+            <button class="btn-simulado" onclick="iniciarSimulado()">
+                Fazer novo simulado
+            </button>
+
+            <button class="btn-normal" onclick="iniciarModoTreino()">
+                Voltar ao modo treino
+            </button>
+        </div>
+    `;
+}
+
+iniciar();
+</script>
+
+</body>
+</html>

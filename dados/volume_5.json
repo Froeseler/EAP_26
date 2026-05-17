@@ -1,0 +1,1397 @@
+[
+    {
+        "id": 3267201,
+
+        "volume": "Volume 5",
+
+        "topico": "Finalidade e Objetivos",
+
+        "pergunta": "O MABOM de Salvamento Aquático do CBMMG tem como uma de suas finalidades padronizar as ações práticas desenvolvidas pelos militares em ocorrências de prevenção e atendimento aquático.",
+
+        "resposta": true,
+
+        "explicacao": "O manual busca instruir e padronizar as ações operacionais de Salvamento Aquático."
+    },
+
+    {
+        "id": 3267202,
+
+        "volume": "Volume 5",
+
+        "topico": "Caracterização da atividade",
+
+        "pergunta": "Em ocorrências de salvamento aquático, os rios são considerados ambientes sem correnteza significativa, o que reduz o risco operacional para o guarda-vidas.",
+
+        "resposta": false,
+
+        "explicacao": "O manual destaca que rios possuem correnteza variável, aumentando o risco operacional."
+    },
+
+    {
+        "id": 3267203,
+
+        "volume": "Volume 5",
+
+        "topico": "Finalidade e Objetivos",
+
+        "pergunta": "O uso de técnicas padronizadas de comunicação entre militares empregados no salvamento aquático é um dos objetivos específicos do MABOM.",
+
+        "resposta": true,
+
+        "explicacao": "O manual define parâmetros de comunicação entre militares na atividade."
+    },
+
+    {
+        "id": 3267204,
+
+        "volume": "Volume 5",
+
+        "topico": "Técnicas de salvamento com uso de equipamentos",
+
+        "pergunta": "A técnica 'isca-viva' é utilizada em salvamento aquático em águas rápidas.",
+
+        "resposta": true,
+
+        "explicacao": "O manual apresenta a técnica 'isca-viva' para salvamento em águas rápidas."
+    },
+
+    {
+        "id": 3267205,
+
+        "volume": "Volume 5",
+
+        "topico": "Equipamentos empregados no salvamento aquático",
+
+        "pergunta": "O guarda-vidas deve priorizar exclusivamente o salvamento direto, evitando o uso de equipamentos flutuadores durante o atendimento.",
+
+        "resposta": false,
+
+        "explicacao": "O manual prevê uso de flutuadores e equipamentos para aumento da segurança operacional."
+    },
+
+    {
+        "id": 3267206,
+
+        "volume": "Volume 5",
+
+        "topico": "Prevenção a Afogamentos",
+
+        "pergunta": "A atuação preventiva e a gestão do risco de desastre são consideradas essenciais no enfrentamento aos afogamentos.",
+
+        "resposta": true,
+
+        "explicacao": "O manual enfatiza a prevenção e a gestão do risco como fundamentais para preservação da vida."
+    },
+
+    {
+        "id": 3267207,
+
+        "volume": "Volume 5",
+
+        "topico": "Técnicas de salvamento sem uso de equipamentos",
+
+        "pergunta": "O reboque peito cruzado é indicado para situação com apenas um socorrista.",
+
+        "resposta": true,
+
+        "explicacao": "O manual prevê o reboque peito cruzado para atuação individual do socorrista."
+    },
+
+    {
+        "id": 3267208,
+
+        "volume": "Volume 5",
+
+        "topico": "Atendimento a vítimas com suspeita de trauma associado",
+
+        "pergunta": "Em casos de afogamento com suspeita de trauma associado, o atendimento deve ignorar protocolos de estabilização devido à prioridade respiratória.",
+
+        "resposta": false,
+
+        "explicacao": "O manual prevê atendimento específico para trauma associado ao afogamento."
+    },
+
+    {
+        "id": 3267209,
+
+        "volume": "Volume 5",
+
+        "topico": "Equipamentos empregados no salvamento aquático",
+
+        "pergunta": "O apito é considerado equipamento empregado no salvamento aquático para comunicação sonora operacional.",
+
+        "resposta": true,
+
+        "explicacao": "O apito integra os meios de comunicação sonora do guarda-vidas."
+    },
+
+    {
+        "id": 3267210,
+
+        "volume": "Volume 5",
+
+        "topico": "Operações com aeronaves",
+
+        "pergunta": "O MABOM restringe o emprego de aeronaves exclusivamente ao transporte hospitalar de vítimas de afogamento.",
+
+        "resposta": false,
+
+        "explicacao": "O manual prevê operações como lançamento de guarda-vidas e emprego de cesto tipo puçá."
+    },
+
+      {
+        "id": 3267001,
+
+        "volume": "Volume 5",
+
+        "topico": "Caracterização da atividade",
+
+        "pergunta": "Os rios com água corrente possuem correnteza variável e estão associados a elevados índices de afogamento devido à ampla utilização humana.",
+
+        "resposta": true,
+
+        "explicacao": "O manual destaca que rios possuem correnteza variável e ampla utilização, contribuindo para maiores índices de afogamento."
+    },
+
+    {
+        "id": 3267002,
+
+        "volume": "Volume 5",
+
+        "topico": "Caracterização da atividade",
+
+        "pergunta": "As cachoeiras estão associadas exclusivamente a ocorrências de afogamento, sem relação com traumas mecânicos.",
+
+        "resposta": false,
+
+        "explicacao": "O manual informa que cachoeiras estão associadas também a quedas, choques mecânicos e traumas diversos."
+    },
+
+    {
+        "id": 3267003,
+
+        "volume": "Volume 5",
+
+        "topico": "Caracterização da atividade",
+
+        "pergunta": "A técnica de alcançar consiste em tentar atingir a vítima da margem sem adentrar intencionalmente na água.",
+
+        "resposta": true,
+
+        "explicacao": "O procedimento de alcançar utiliza bastões, escadas ou objetos flutuantes sem entrada deliberada na água."
+    },
+
+    {
+        "id": 3267004,
+
+        "volume": "Volume 5",
+
+        "topico": "Caracterização da atividade",
+
+        "pergunta": "A técnica de nadar até a vítima deve ser sempre a primeira opção do bombeiro devido à rapidez do salvamento.",
+
+        "resposta": false,
+
+        "explicacao": "O manual ressalta que nadar até a vítima possui elevado grau de risco e deve ser a última opção considerada."
+    },
+
+    {
+        "id": 3267005,
+
+        "volume": "Volume 5",
+
+        "topico": "Epidemiologia do Afogamento",
+
+        "pergunta": "O afogamento caracteriza-se pela aspiração de líquido não corporal pelas vias aéreas superiores em decorrência de imersão ou submersão.",
+
+        "resposta": true,
+
+        "explicacao": "Essa é a definição operacional apresentada no manual."
+    },
+
+    {
+        "id": 3267006,
+
+        "volume": "Volume 5",
+
+        "topico": "Epidemiologia do Afogamento",
+
+        "pergunta": "Engolir água sem aspiração pelas vias aéreas superiores já caracteriza afogamento.",
+
+        "resposta": false,
+
+        "explicacao": "Afogamento ocorre quando há aspiração pelas vias aéreas superiores, não apenas ingestão pelo sistema digestivo."
+    },
+
+    {
+        "id": 3267007,
+
+        "volume": "Volume 5",
+
+        "topico": "Epidemiologia do Afogamento",
+
+        "pergunta": "Segundo dados apresentados no manual, mais de 90% das mortes por afogamento ocorrem em países de baixa e média renda.",
+
+        "resposta": true,
+
+        "explicacao": "O manual apresenta dados da OMS demonstrando a predominância em países de baixa e média renda."
+    },
+
+    {
+        "id": 3267008,
+
+        "volume": "Volume 5",
+
+        "topico": "Epidemiologia do Afogamento",
+
+        "pergunta": "No Brasil, a maioria dos afogamentos ocorre em piscinas e recipientes artificiais.",
+
+        "resposta": false,
+
+        "explicacao": "O manual informa que cerca de 90% dos afogamentos ocorrem em águas naturais."
+    },
+
+    {
+        "id": 3267009,
+
+        "volume": "Volume 5",
+
+        "topico": "Epidemiologia do Afogamento",
+
+        "pergunta": "O uso de álcool e drogas entorpecentes está associado a grande parte dos casos de afogamento.",
+
+        "resposta": true,
+
+        "explicacao": "O manual aponta associação frequente entre afogamentos e uso de álcool ou drogas."
+    },
+
+    {
+        "id": 3267010,
+
+        "volume": "Volume 5",
+
+        "topico": "Epidemiologia do Afogamento",
+
+        "pergunta": "O afogamento deve ser entendido apenas como uma ocorrência operacional, sem relação com saúde pública.",
+
+        "resposta": false,
+
+        "explicacao": "O manual trata o afogamento como importante problema de saúde pública."
+    },
+        {
+        "id": 3267021,
+
+        "volume": "Volume 5",
+
+        "topico": "Prevenção a Afogamentos",
+
+        "pergunta": "Segundo o MABOM, aproximadamente 3% dos afogamentos registrados possuem como vítimas turistas, sendo que 10% desse total é composto por indivíduos mineiros.",
+
+        "resposta": true,
+
+        "explicacao": "O manual apresenta esse dado ao abordar afogamentos envolvendo turistas."
+    },
+
+    {
+        "id": 3267022,
+
+        "volume": "Volume 5",
+
+        "topico": "Epidemiologia do Afogamento",
+
+        "pergunta": "O afogamento representa a principal causa de morte no Brasil entre crianças de 1 a 9 anos.",
+
+        "resposta": false,
+
+        "explicacao": "O manual informa que o afogamento é a segunda causa de morte nessa faixa etária."
+    },
+
+    {
+        "id": 3267023,
+
+        "volume": "Volume 5",
+
+        "topico": "Prevenção a Afogamentos",
+
+        "pergunta": "A USLA estima que, para cada resgate realizado, existam aproximadamente 43 ações preventivas efetuadas pelos guarda-vidas.",
+
+        "resposta": true,
+
+        "explicacao": "O dado demonstra a relevância operacional da prevenção em comparação ao salvamento efetivo."
+    },
+
+    {
+        "id": 3267024,
+
+        "volume": "Volume 5",
+
+        "topico": "Epidemiologia do Afogamento",
+
+        "pergunta": "Segundo o manual, cerca de 8,5% dos afogamentos ocorrem em águas artificiais, como piscinas, recipientes e banheiras.",
+
+        "resposta": true,
+
+        "explicacao": "O manual apresenta esse percentual ao tratar da epidemiologia dos afogamentos."
+    },
+
+    {
+        "id": 3267025,
+
+        "volume": "Volume 5",
+
+        "topico": "Prevenção a Afogamentos",
+
+        "pergunta": "Conforme estatísticas do CBMMG mencionadas no manual, os registros de MASA tendem a aumentar a partir de agosto, alcançando maiores índices entre novembro e março.",
+
+        "resposta": true,
+
+        "explicacao": "O manual relaciona esse aumento às temperaturas mais elevadas."
+    },
+
+    {
+        "id": 3267026,
+
+        "volume": "Volume 5",
+
+        "topico": "Caracterização da atividade",
+
+        "pergunta": "As represas diferenciam-se dos açudes principalmente por serem estruturas de menor porte voltadas exclusivamente à irrigação.",
+
+        "resposta": false,
+
+        "explicacao": "Represas possuem maior porte e são utilizadas para geração de energia e abastecimento hídrico em larga escala."
+    },
+
+    {
+        "id": 3267027,
+
+        "volume": "Volume 5",
+
+        "topico": "Caracterização da atividade",
+
+        "pergunta": "Os poços artificiais mencionados no manual normalmente estão associados à subsistência por meio do acesso a aquíferos artesianos.",
+
+        "resposta": true,
+
+        "explicacao": "O manual diferencia poços naturais e artificiais, destacando sua relação com aquíferos."
+    },
+
+    {
+        "id": 3267028,
+
+        "volume": "Volume 5",
+
+        "topico": "Prevenção a Afogamentos",
+
+        "pergunta": "A prevenção reativa inclui advertências sonoras realizadas por guarda-vidas a banhistas em áreas de risco.",
+
+        "resposta": true,
+
+        "explicacao": "O manual classifica advertências e uso de apito como prevenção reativa."
+    },
+
+    {
+        "id": 3267029,
+
+        "volume": "Volume 5",
+
+        "topico": "Epidemiologia do Afogamento",
+
+        "pergunta": "Segundo o manual, pessoas com até 29 anos representam aproximadamente metade das vítimas fatais de afogamento.",
+
+        "resposta": true,
+
+        "explicacao": "O texto destaca elevada incidência de mortes em indivíduos até 29 anos."
+    },
+
+    {
+        "id": 3267030,
+
+        "volume": "Volume 5",
+
+        "topico": "Prevenção a Afogamentos",
+
+        "pergunta": "O manual recomenda que, em situações de perigo na água, a vítima nade contra a correnteza até alcançar a margem mais próxima.",
+
+        "resposta": false,
+
+        "explicacao": "A orientação correta é manter a calma, flutuar e acenar por socorro, evitando nadar contra a correnteza."
+    },
+        {
+        "id": 3267031,
+
+        "volume": "Volume 5",
+
+        "topico": "Aptidões físicas",
+
+        "pergunta": "Segundo a International Life Saving Federation (ILS), uma das competências básicas do guarda-vidas é nadar 400 metros em menos de 9 minutos sem utilização de equipamentos.",
+
+        "resposta": true,
+
+        "explicacao": "O manual apresenta esse requisito mínimo dentre as competências básicas da ILS."
+    },
+
+    {
+        "id": 3267032,
+
+        "volume": "Volume 5",
+
+        "topico": "Aptidões físicas",
+
+        "pergunta": "De acordo com a ILS, a prova de correr-nadar-correr consiste em correr 100m, nadar 400m e correr mais 100m em até 8 minutos.",
+
+        "resposta": false,
+
+        "explicacao": "A sequência correta é correr 200m, nadar 200m e correr mais 200m em até 8 minutos."
+    },
+
+    {
+        "id": 3267033,
+
+        "volume": "Volume 5",
+
+        "topico": "Aptidões físicas",
+
+        "pergunta": "O manual destaca que o fortalecimento de core deve receber atenção especial devido à necessidade de transporte de vítimas, equipamentos e embarcações.",
+
+        "resposta": true,
+
+        "explicacao": "O fortalecimento do core auxilia na preservação da coluna e na execução das atividades operacionais."
+    },
+
+    {
+        "id": 3267034,
+
+        "volume": "Volume 5",
+
+        "topico": "Aptidões físicas",
+
+        "pergunta": "Segundo o manual, a flexibilidade de membros inferiores é apontada como principal fator para aumento da eficiência do nado de aproximação.",
+
+        "resposta": false,
+
+        "explicacao": "O manual enfatiza principalmente a flexibilidade de membros superiores para ampliar a eficiência das braçadas."
+    },
+
+    {
+        "id": 3267035,
+
+        "volume": "Volume 5",
+
+        "topico": "Aptidões físicas",
+
+        "pergunta": "A Matriz Curricular Nacional prevê que o profissional de salvamento aquático deve possuir resistência física adequada ao desempenho de suas funções.",
+
+        "resposta": true,
+
+        "explicacao": "O item 3.8.3 da Matriz Curricular Nacional é citado pelo manual nesse sentido."
+    },
+
+    {
+        "id": 3267036,
+
+        "volume": "Volume 5",
+
+        "topico": "Aptidões físicas",
+
+        "pergunta": "Segundo a ILS, a competência de apneia exige percurso de 50 metros com recuperação de três objetos localizados a 10 metros da extremidade profunda da piscina.",
+
+        "resposta": false,
+
+        "explicacao": "O manual descreve apneia por 25 metros com recuperação de três objetos a 5 metros da extremidade profunda."
+    },
+
+    {
+        "id": 3267037,
+
+        "volume": "Volume 5",
+
+        "topico": "Aspectos psicológicos e sociais",
+
+        "pergunta": "O guarda-vidas deve manter bom relacionamento interpessoal, adotando postura simpática e educada com banhistas, sem deixar de agir firmemente em situações de risco.",
+
+        "resposta": true,
+
+        "explicacao": "O manual destaca simultaneamente sociabilidade e postura firme diante de condutas inseguras."
+    },
+
+    {
+        "id": 3267038,
+
+        "volume": "Volume 5",
+
+        "topico": "Aspectos psicológicos e sociais",
+
+        "pergunta": "Segundo o manual, o trabalho do guarda-vidas inicia-se apenas após a entrada na água para execução do salvamento.",
+
+        "resposta": false,
+
+        "explicacao": "O guarda-vidas atua previamente em reconhecimento da área, sinalização e ações preventivas."
+    },
+
+    {
+        "id": 3267039,
+
+        "volume": "Volume 5",
+
+        "topico": "Alimentação, hidratação e composição corporal",
+
+        "pergunta": "Devido à exposição excessiva ao calor, o manual recomenda que o guarda-vidas mantenha pontos imediatos de hidratação e reposição energética em seu posto de trabalho.",
+
+        "resposta": true,
+
+        "explicacao": "A hidratação adequada é considerada essencial para manutenção da capacidade operacional."
+    },
+
+    {
+        "id": 3267040,
+
+        "volume": "Volume 5",
+
+        "topico": "Aptidões físicas",
+
+        "pergunta": "Segundo o manual, os impactos do envelhecimento sobre o condicionamento físico do guarda-vidas atingem principalmente flexibilidade e coordenação, sem prejuízo relevante da força e resistência anaeróbica.",
+
+        "resposta": false,
+
+        "explicacao": "O manual destaca redução principalmente da força, potência e resistência anaeróbica."
+    },
+    {
+        "id": 3267041,
+
+        "volume": "Volume 5",
+
+        "topico": "Classificações do salvamento aquático",
+
+        "pergunta": "Mesmo possuindo plenas condições físicas e técnicas, o guarda-vidas deve, sempre que possível, evitar o contato corporal direto com a vítima durante o salvamento.",
+
+        "resposta": true,
+
+        "explicacao": "O manual recomenda priorizar o salvamento indireto sempre que possível."
+    },
+
+    {
+        "id": 3267042,
+
+        "volume": "Volume 5",
+
+        "topico": "Classificações do salvamento aquático",
+
+        "pergunta": "O salvamento simples caracteriza-se pela utilização obrigatória de equipamentos de flutuação e propulsão.",
+
+        "resposta": false,
+
+        "explicacao": "O salvamento simples ocorre sem utilização de equipamentos de proteção, flutuação, tração ou propulsão."
+    },
+
+    {
+        "id": 3267043,
+
+        "volume": "Volume 5",
+
+        "topico": "Classificações do salvamento aquático",
+
+        "pergunta": "No salvamento com embarcação, além do risco de choque direto da vítima com casco ou hélice, o deslocamento de massa de água pode agravar a situação da vítima.",
+
+        "resposta": true,
+
+        "explicacao": "O manual alerta para o risco causado pela movimentação da água durante a aproximação."
+    },
+
+    {
+        "id": 3267044,
+
+        "volume": "Volume 5",
+
+        "topico": "Classificações do salvamento aquático",
+
+        "pergunta": "As aeronaves de asas fixas são consideradas mais adequadas ao salvamento aquático devido à maior estabilidade em deslocamentos verticais.",
+
+        "resposta": false,
+
+        "explicacao": "O manual destaca que aeronaves de asas rotativas são mais adequadas pela manobrabilidade e deslocamentos precisos."
+    },
+
+    {
+        "id": 3267045,
+
+        "volume": "Volume 5",
+
+        "topico": "Salvamento em cachoeiras",
+
+        "pergunta": "O fenômeno denominado 'cabeça-d’água' está associado ao aumento repentino do volume da correnteza em rios de leito estreito.",
+
+        "resposta": true,
+
+        "explicacao": "O manual descreve a cabeça-d’água como aumento abrupto da correnteza causado por chuvas em regiões superiores do rio."
+    },
+
+    {
+        "id": 3267046,
+
+        "volume": "Volume 5",
+
+        "topico": "Salvamento em piscinas",
+
+        "pergunta": "A inspeção tridimensional da piscina envolve avaliação apenas da profundidade e da qualidade da água.",
+
+        "resposta": false,
+
+        "explicacao": "O manual define inspeção tridimensional como análise da largura, comprimento e profundidade."
+    },
+
+    {
+        "id": 3267047,
+
+        "volume": "Volume 5",
+
+        "topico": "Equipamentos empregados no salvamento aquático",
+
+        "pergunta": "Nadadeiras com palas maiores e mais rígidas fornecem maior propulsão, porém aumentam o desgaste físico do guarda-vidas.",
+
+        "resposta": true,
+
+        "explicacao": "O manual relaciona maior propulsão ao aumento da resistência e fadiga física."
+    },
+
+    {
+        "id": 3267048,
+
+        "volume": "Volume 5",
+
+        "topico": "Equipamentos empregados no salvamento aquático",
+
+        "pergunta": "O snorkel recomendado para salvamento aquático deve possuir comprimento máximo aproximado de 40 centímetros.",
+
+        "resposta": true,
+
+        "explicacao": "O manual estabelece dimensões recomendadas para eficiência respiratória e redução de pressão hidrostática."
+    },
+
+    {
+        "id": 3267049,
+
+        "volume": "Volume 5",
+
+        "topico": "Equipamentos empregados no salvamento aquático",
+
+        "pergunta": "O flutuador Lifebelt utiliza cabo com aproximadamente 2,5 metros de comprimento e flutuabilidade positiva.",
+
+        "resposta": true,
+
+        "explicacao": "O cabo auxilia no aumento da distância de segurança entre vítima e socorrista."
+    },
+
+    {
+        "id": 3267050,
+
+        "volume": "Volume 5",
+
+        "topico": "Processo de afogamento",
+
+        "pergunta": "Durante a fase de pânico do afogamento, a vítima geralmente consegue pedir socorro verbalmente e realizar deslocamento eficiente até local seguro.",
+
+        "resposta": false,
+
+        "explicacao": "Na fase de pânico a vítima concentra energia na respiração e normalmente não consegue pedir ajuda adequadamente."
+    },
+        {
+        "id": 3267051,
+
+        "volume": "Volume 5",
+
+        "topico": "Fases do salvamento aquático",
+
+        "pergunta": "A sequência operacional do salvamento aquático apresentada no manual prevê que o nado de aproximação ocorre antes da entrada na água.",
+
+        "resposta": false,
+
+        "explicacao": "A entrada na água é a primeira etapa da sequência operacional."
+    },
+
+    {
+        "id": 3267052,
+
+        "volume": "Volume 5",
+
+        "topico": "Tipos de entrada na água",
+
+        "pergunta": "A entrada de ponta é recomendada para águas turvas e ambientes com baixa visibilidade devido à maior velocidade de aproximação.",
+
+        "resposta": false,
+
+        "explicacao": "A entrada de ponta é indicada apenas para piscinas com profundidade adequada."
+    },
+
+    {
+        "id": 3267053,
+
+        "volume": "Volume 5",
+
+        "topico": "Tipos de entrada na água",
+
+        "pergunta": "A entrada japonesa permite manter contato visual contínuo com a vítima porque a cabeça do socorrista não submerge durante a entrada.",
+
+        "resposta": true,
+
+        "explicacao": "Essa é uma das principais vantagens operacionais da entrada japonesa."
+    },
+
+    {
+        "id": 3267054,
+
+        "volume": "Volume 5",
+
+        "topico": "Tipos de entrada na água",
+
+        "pergunta": "A entrada pranchada é especialmente indicada para águas turvas ou regiões desconhecidas.",
+
+        "resposta": true,
+
+        "explicacao": "O manual recomenda essa técnica em locais com baixa visibilidade ou desconhecimento do fundo."
+    },
+
+    {
+        "id": 3267055,
+
+        "volume": "Volume 5",
+
+        "topico": "Nado de aproximação",
+
+        "pergunta": "No nado de aproximação, o guarda-vidas mantém a cabeça fora da água para preservar contato visual constante com a vítima.",
+
+        "resposta": true,
+
+        "explicacao": "O procedimento busca garantir monitoramento contínuo da vítima."
+    },
+
+    {
+        "id": 3267056,
+
+        "volume": "Volume 5",
+
+        "topico": "Nado de aproximação",
+
+        "pergunta": "O arrasto provocado pela cabeça fora da água reduz significativamente o gasto energético durante o nado de aproximação.",
+
+        "resposta": false,
+
+        "explicacao": "A cabeça fora da água aumenta o arrasto e eleva o gasto energético do socorrista."
+    },
+
+    {
+        "id": 3267057,
+
+        "volume": "Volume 5",
+
+        "topico": "Manobra de aproximação: canivete",
+
+        "pergunta": "A manobra denominada canivete deve ser executada preferencialmente em águas límpidas, devido à necessidade de visibilidade.",
+
+        "resposta": true,
+
+        "explicacao": "A execução do canivete depende da visualização adequada da vítima."
+    },
+
+    {
+        "id": 3267058,
+
+        "volume": "Volume 5",
+
+        "topico": "Manobra de aproximação: canivete",
+
+        "pergunta": "Segundo o manual, o canivete deve ser iniciado a aproximadamente 1,5 metro da vítima para evitar contato físico indesejado.",
+
+        "resposta": true,
+
+        "explicacao": "A distância de segurança reduz o risco da vítima agarrar o socorrista."
+    },
+
+    {
+        "id": 3267059,
+
+        "volume": "Volume 5",
+
+        "topico": "Abordagem da vítima",
+
+        "pergunta": "Na abordagem de vítima consciente na superfície, o contato verbal é utilizado para reduzir o risco de reação agressiva e contato físico perigoso.",
+
+        "resposta": true,
+
+        "explicacao": "O manual destaca a importância da comunicação para tranquilizar a vítima."
+    },
+
+    {
+        "id": 3267060,
+
+        "volume": "Volume 5",
+
+        "topico": "Abordagem da vítima submersa",
+
+        "pergunta": "Em vítimas submersas com suspeita de TRM, o guarda-vidas deve estabilizar a coluna cervical já durante a subida para a superfície.",
+
+        "resposta": true,
+
+        "explicacao": "O manual orienta posicionamento das mãos na região cervical ainda durante o resgate submerso."
+    },
+    {
+        "id": 3267061,
+
+        "volume": "Volume 5",
+
+        "topico": "Nado de reboque",
+
+        "pergunta": "No reboque sem nadadeiras, a pernada tipo tesoura é utilizada por proporcionar maior propulsão e conservação de energia.",
+
+        "resposta": true,
+
+        "explicacao": "O manual destaca a pernada tipo tesoura como técnica eficiente para deslocamento e economia energética."
+    },
+
+    {
+        "id": 3267062,
+
+        "volume": "Volume 5",
+
+        "topico": "Nado de reboque",
+
+        "pergunta": "Durante o reboque com nadadeiras, o guarda-vidas deve permanecer completamente alinhado em posição horizontal, evitando qualquer inclinação diagonal.",
+
+        "resposta": false,
+
+        "explicacao": "O manual orienta posição levemente diagonal devido ao peso da vítima sobre o socorrista."
+    },
+
+    {
+        "id": 3267063,
+
+        "volume": "Volume 5",
+
+        "topico": "Técnicas de desvencilhamento",
+
+        "pergunta": "As técnicas de desvencilhamento devem ser utilizadas prioritariamente como método padrão de abordagem da vítima.",
+
+        "resposta": false,
+
+        "explicacao": "O manual afirma que o desvencilhamento deve ser evitado ao máximo, pois indica falha na aproximação."
+    },
+
+    {
+        "id": 3267064,
+
+        "volume": "Volume 5",
+
+        "topico": "Técnicas de desvencilhamento",
+
+        "pergunta": "No agarramento frontal pelos cabelos ou pescoço, o guarda-vidas deve girar para fora, afastando a mão da vítima do próprio corpo.",
+
+        "resposta": true,
+
+        "explicacao": "Essa é a técnica indicada para romper o agarramento."
+    },
+
+    {
+        "id": 3267065,
+
+        "volume": "Volume 5",
+
+        "topico": "Reboque peito cruzado",
+
+        "pergunta": "No reboque peito cruzado, o braço do guarda-vidas deve passar por baixo da axila da vítima e apoiar diretamente a região cervical.",
+
+        "resposta": false,
+
+        "explicacao": "O braço abraça a vítima por cima do ombro, posicionando a mão sob a axila oposta."
+    },
+
+    {
+        "id": 3267066,
+
+        "volume": "Volume 5",
+
+        "topico": "Reboque pelas axilas",
+
+        "pergunta": "No reboque pelas axilas, o entrelaçamento das mãos dos socorristas auxilia na estabilização da vítima durante o deslocamento.",
+
+        "resposta": true,
+
+        "explicacao": "O manual descreve o entrelaçamento das mãos para estabilização e visualização da vítima."
+    },
+
+    {
+        "id": 3267067,
+
+        "volume": "Volume 5",
+
+        "topico": "Reboque com flutuador",
+
+        "pergunta": "Segundo o manual, o flutuador deve ser arremessado diretamente contra a vítima para agilizar o contato inicial.",
+
+        "resposta": false,
+
+        "explicacao": "O flutuador não deve ser arremessado, pois pode causar lesões."
+    },
+
+    {
+        "id": 3267068,
+
+        "volume": "Volume 5",
+
+        "topico": "Isca-viva",
+
+        "pergunta": "A técnica de isca-viva somente deve ser empregada após avaliação minuciosa do cenário e descarte das alternativas de resgate menos arriscadas.",
+
+        "resposta": true,
+
+        "explicacao": "O manual reforça que a técnica envolve elevado risco operacional."
+    },
+
+    {
+        "id": 3267069,
+
+        "volume": "Volume 5",
+
+        "topico": "Retirada de vítimas de piscinas",
+
+        "pergunta": "Após retirada da vítima da piscina, o manual orienta posicioná-la lateralizada para o lado direito, facilitando o escoamento da água do pulmão esquerdo.",
+
+        "resposta": true,
+
+        "explicacao": "A posição lateral direita auxilia na respiração e recuperação da vítima."
+    },
+
+    {
+        "id": 3267070,
+
+        "volume": "Volume 5",
+
+        "topico": "Comunicação sonora",
+
+        "pergunta": "Segundo a padronização apresentada, dois silvos curtos no apito indicam confirmação de afogamento em andamento.",
+
+        "resposta": false,
+
+        "explicacao": "Dois silvos curtos representam advertência ao banhista; um silvo longo indica afogamento em andamento."
+    },
+        {
+        "id": 3267071,
+
+        "volume": "Volume 5",
+
+        "topico": "Classificação do afogamento",
+
+        "pergunta": "Segundo o manual, aproximadamente 90% dos afogamentos são classificados como afogamento primário.",
+
+        "resposta": true,
+
+        "explicacao": "O afogamento primário ocorre sem causa precipitante prévia e representa cerca de 90% dos casos."
+    },
+
+    {
+        "id": 3267072,
+
+        "volume": "Volume 5",
+
+        "topico": "Classificação do afogamento",
+
+        "pergunta": "O afogamento secundário caracteriza-se exclusivamente por traumas físicos ocorridos antes da submersão.",
+
+        "resposta": false,
+
+        "explicacao": "O afogamento secundário pode decorrer de patologias clínicas ou traumáticas."
+    },
+
+    {
+        "id": 3267073,
+
+        "volume": "Volume 5",
+
+        "topico": "Grau do afogado",
+
+        "pergunta": "O afogamento Grau 3 é caracterizado por grande quantidade de espuma na boca ou nariz e presença de pulso radial.",
+
+        "resposta": true,
+
+        "explicacao": "Essa é a definição operacional apresentada no quadro de graus do afogamento."
+    },
+
+    {
+        "id": 3267074,
+
+        "volume": "Volume 5",
+
+        "topico": "Grau do afogado",
+
+        "pergunta": "O afogamento Grau 4 caracteriza-se pela ausência de pulso carotídeo.",
+
+        "resposta": false,
+
+        "explicacao": "No Grau 4 há ausência de pulso radial, não necessariamente ausência de pulso carotídeo."
+    },
+
+    {
+        "id": 3267075,
+
+        "volume": "Volume 5",
+
+        "topico": "Tratamento",
+
+        "pergunta": "No afogamento Grau 2, o protocolo recomenda administração de oxigênio a 5 litros por minuto por cateter nasal.",
+
+        "resposta": true,
+
+        "explicacao": "O tratamento do Grau 2 prevê O2 a 5L/min com cateter nasal ou máscara simples."
+    },
+
+    {
+        "id": 3267076,
+
+        "volume": "Volume 5",
+
+        "topico": "Tratamento",
+
+        "pergunta": "No afogamento Grau 3, a posição lateral de segurança deve ser realizada preferencialmente sobre o lado esquerdo.",
+
+        "resposta": false,
+
+        "explicacao": "O manual orienta posicionamento sobre o lado direito."
+    },
+
+    {
+        "id": 3267077,
+
+        "volume": "Volume 5",
+
+        "topico": "Tratamento",
+
+        "pergunta": "No afogamento Grau 5, após retorno da respiração espontânea, a vítima deve ser tratada como Grau 4.",
+
+        "resposta": true,
+
+        "explicacao": "Essa é a conduta prevista após reversão da parada respiratória."
+    },
+
+    {
+        "id": 3267078,
+
+        "volume": "Volume 5",
+
+        "topico": "Tratamento",
+
+        "pergunta": "Em casos de PCR decorrente de afogamento, o protocolo prevê fornecimento de 10 ventilações ainda na água, quando possível e seguro.",
+
+        "resposta": true,
+
+        "explicacao": "O manual recomenda ventilações ainda na água em determinadas situações."
+    },
+
+    {
+        "id": 3267079,
+
+        "volume": "Volume 5",
+
+        "topico": "Tratamento",
+
+        "pergunta": "O afogado Grau Resgate deve obrigatoriamente ser encaminhado ao hospital, independentemente da ausência de sintomas.",
+
+        "resposta": false,
+
+        "explicacao": "A vítima pode ser liberada após avaliação, caso esteja consciente, orientada e sem sinais clínicos."
+    },
+
+    {
+        "id": 3267080,
+
+        "volume": "Volume 5",
+
+        "topico": "Tratamento",
+
+        "pergunta": "Nos casos de afogamento Grau 6, após retorno da consciência e sucesso da RCP, a vítima passa a ser tratada como Grau 4.",
+
+        "resposta": true,
+
+        "explicacao": "Essa é a conduta operacional descrita no protocolo."
+    },
+       {
+        "id": 3267081,
+
+        "volume": "Volume 5",
+
+        "topico": "Atendimento a vítimas com suspeita de trauma associado",
+
+        "pergunta": "Nos casos de afogamento com suspeita de trauma associado, o primeiro procedimento consiste em estabilizar a cervical antes da verificação da respiração.",
+
+        "resposta": true,
+
+        "explicacao": "O manual estabelece estabilização cervical já na abordagem inicial da vítima."
+    },
+
+    {
+        "id": 3267082,
+
+        "volume": "Volume 5",
+
+        "topico": "Atendimento a vítimas com suspeita de trauma associado",
+
+        "pergunta": "Após posicionamento da prancha longa, os flutuadores devem ser colocados exclusivamente na região lombar da vítima.",
+
+        "resposta": false,
+
+        "explicacao": "Os flutuadores devem ser posicionados na altura do tórax e próximo aos joelhos."
+    },
+
+    {
+        "id": 3267083,
+
+        "volume": "Volume 5",
+
+        "topico": "Condução para atendimento hospitalar",
+
+        "pergunta": "Segundo o manual, grande parte do atendimento ao afogado ocorre predominantemente no local do incidente, inclusive em casos que demandem suporte avançado.",
+
+        "resposta": true,
+
+        "explicacao": "O texto destaca que o atendimento inicial é majoritariamente realizado ainda no local da ocorrência."
+    },
+
+    {
+        "id": 3267084,
+
+        "volume": "Volume 5",
+
+        "topico": "Condução para atendimento hospitalar",
+
+        "pergunta": "Vítimas conscientes ainda dentro da água devem ser encaminhadas imediatamente ao hospital antes da realização dos primeiros socorros.",
+
+        "resposta": false,
+
+        "explicacao": "O manual orienta retirada para área seca e início imediato dos primeiros socorros."
+    },
+
+    {
+        "id": 3267085,
+
+        "volume": "Volume 5",
+
+        "topico": "Condução para atendimento hospitalar",
+
+        "pergunta": "Mesmo em afogamentos Grau Resgate, pequenas queixas após observação podem justificar recomendação de acompanhamento médico ambulatorial.",
+
+        "resposta": true,
+
+        "explicacao": "O protocolo prevê recomendação médica ambulatorial em casos com pequenas queixas."
+    },
+
+    {
+        "id": 3267086,
+
+        "volume": "Volume 5",
+
+        "topico": "Águas poluídas e riscos associados",
+
+        "pergunta": "Águas consideradas impróprias para banho podem apresentar resíduos, esgoto, óleos, algas tóxicas e agentes transmissores de doenças.",
+
+        "resposta": true,
+
+        "explicacao": "O manual relaciona diversos fatores de risco definidos pelo CONAMA."
+    },
+
+    {
+        "id": 3267087,
+
+        "volume": "Volume 5",
+
+        "topico": "Riscos químicos",
+
+        "pergunta": "As cianobactérias presentes em águas poluídas podem provocar irritações cutâneas, vômitos e complicações hepáticas.",
+
+        "resposta": true,
+
+        "explicacao": "O manual descreve diversos efeitos provocados pelas toxinas produzidas por cianobactérias."
+    },
+
+    {
+        "id": 3267088,
+
+        "volume": "Volume 5",
+
+        "topico": "Riscos físicos",
+
+        "pergunta": "Objetos perfurocortantes, metais, galhos e baixas temperaturas são classificados como riscos físicos em operações de salvamento aquático.",
+
+        "resposta": true,
+
+        "explicacao": "O manual enquadra esses elementos na categoria de riscos físicos."
+    },
+
+    {
+        "id": 3267089,
+
+        "volume": "Volume 5",
+
+        "topico": "Condutas em águas poluídas",
+
+        "pergunta": "Nas ocorrências com até 30 minutos de submersão em águas poluídas, a sequência operacional prioriza alcançar, lançar, caminhar, remar e nadar/mergulhar.",
+
+        "resposta": true,
+
+        "explicacao": "O manual estabelece exatamente essa ordem de prioridade operacional."
+    },
+
+    {
+        "id": 3267090,
+
+        "volume": "Volume 5",
+
+        "topico": "Condutas em águas poluídas",
+
+        "pergunta": "Em afogamentos com mais de 1 hora de submersão em águas poluídas, o manual autoriza mergulho sem roupa seca desde que haja embarcação de apoio.",
+
+        "resposta": false,
+
+        "explicacao": "Nesses casos, as buscas submersas exigem roupa seca com isolamento completo."
+    },
+
+    {
+        "id": 3267091,
+
+        "volume": "Volume 5",
+
+        "topico": "Operações com embarcações",
+
+        "pergunta": "Segundo a NR-30, compete ao comandante da embarcação garantir cumprimento das normas relativas ao emprego seguro da embarcação.",
+
+        "resposta": true,
+
+        "explicacao": "O manual atribui essa responsabilidade ao militar mais antigo devidamente credenciado."
+    },
+
+    {
+        "id": 3267092,
+
+        "volume": "Volume 5",
+
+        "topico": "Operações com embarcações",
+
+        "pergunta": "Nas operações em águas correntes, o uso de embarcações a remo deve ser priorizado em relação às embarcações motorizadas.",
+
+        "resposta": false,
+
+        "explicacao": "O manual recomenda priorização de embarcações motorizadas em águas correntes."
+    },
+
+    {
+        "id": 3267093,
+
+        "volume": "Volume 5",
+
+        "topico": "Moto aquática",
+
+        "pergunta": "A aproximação da vítima com moto aquática deve ocorrer perpendicularmente à lateral da embarcação, mantendo distância aproximada de 3 metros.",
+
+        "resposta": true,
+
+        "explicacao": "Essa é a distância operacional de segurança prevista no manual."
+    },
+
+    {
+        "id": 3267094,
+
+        "volume": "Volume 5",
+
+        "topico": "Moto aquática",
+
+        "pergunta": "No resgate com SLED, a vítima deve ser posicionada em decúbito dorsal para facilitar visualização constante pelo socorrista.",
+
+        "resposta": false,
+
+        "explicacao": "O manual orienta posicionamento em decúbito ventral."
+    },
+
+    {
+        "id": 3267095,
+
+        "volume": "Volume 5",
+
+        "topico": "Operações com embarcações",
+
+        "pergunta": "Durante aproximação de bote inflável com motor de popa, o motor deve permanecer ligado para garantir maior controle da embarcação.",
+
+        "resposta": false,
+
+        "explicacao": "O motor deve ser desligado durante a aproximação final da vítima."
+    },
+
+    {
+        "id": 3267096,
+
+        "volume": "Volume 5",
+
+        "topico": "Operações com aeronaves",
+
+        "pergunta": "O emprego de aeronaves em salvamento aquático é indicado principalmente para locais de difícil acesso.",
+
+        "resposta": true,
+
+        "explicacao": "A aeronave oferece rapidez e versatilidade em áreas complexas."
+    },
+
+    {
+        "id": 3267097,
+
+        "volume": "Volume 5",
+
+        "topico": "Desova aquática",
+
+        "pergunta": "Durante a desova aquática, o guarda-vidas deve projetar-se para frente protegendo a face com o antebraço direito.",
+
+        "resposta": true,
+
+        "explicacao": "O procedimento operacional prevê essa proteção durante o salto."
+    },
+
+    {
+        "id": 3267098,
+
+        "volume": "Volume 5",
+
+        "topico": "Desova aquática",
+
+        "pergunta": "Os equipamentos individuais do guarda-vidas devem permanecer fixados ao corpo durante o salto para evitar perda de material.",
+
+        "resposta": false,
+
+        "explicacao": "Os equipamentos devem ser lançados antes para evitar riscos à aeronave."
+    },
+
+    {
+        "id": 3267099,
+
+        "volume": "Volume 5",
+
+        "topico": "Emprego de cesto tipo Puçá",
+
+        "pergunta": "Após estabilização da vítima na água, o Puçá é submergido para acomodação segura antes da evacuação aérea.",
+
+        "resposta": true,
+
+        "explicacao": "O procedimento operacional prevê submersão controlada do equipamento."
+    },
+
+    {
+        "id": 3267100,
+
+        "volume": "Volume 5",
+
+        "topico": "Emprego de RPA",
+
+        "pergunta": "Aeronaves remotamente pilotadas podem ser empregadas para monitoramento de balneários extensos e apoio à localização de vítimas.",
+
+        "resposta": true,
+
+        "explicacao": "O manual prevê uso de RPAs em monitoramento, localização e apoio operacional."
+    }
+
+
+    
+]
